@@ -1,0 +1,1 @@
+/ # Inicialización del cliente de Supabase /

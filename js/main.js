@@ -1,0 +1,1 @@
+/# Orquestador: Maneja los clics en categorías y carga inicial/

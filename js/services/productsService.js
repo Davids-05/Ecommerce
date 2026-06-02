@@ -1,0 +1,1 @@
+/# AQUÍ: Funciones para traer productos por CATEGORÍA/
